@@ -2,6 +2,8 @@
 
 ![The Other Garden](docs/preview.jpg)
 
+> **Scene Showcase / 场景展示**：[Watch on Douyin](https://v.douyin.com/P_PlrCLZIrE/)
+
 以《鬼妈妈》（Coraline）的 Other World 为灵感的原创程序化微缩花园。中央粉红宫殿、左侧紫梅戏剧小屋与右侧马戏阁楼塔屋，围绕蓝紫荧光夜间花园展开。原作中几位住户同住粉红宫殿；本场景保留三栋布局，将人物空间分别做成主题化建筑。非官方练习作品，未使用电影模型、画面或音轨。
 
 ## 打开
