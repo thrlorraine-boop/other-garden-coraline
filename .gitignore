@@ -1,0 +1,12 @@
+# Dependencies
+node_modules/
+
+# OS and temporary files
+.DS_Store
+Thumbs.db
+*.tmp
+*.log
+
+# Optional: font subsetting raw source
+# (The runtime 3D scene only uses vendor/fonts/*.woff2)
+*.ttf

@@ -1,0 +1,15 @@
+{
+  "name": "other-garden-coraline",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "scripts": {
+    "build": "node ./另一个世界/build.mjs",
+    "verify": "node ./另一个世界/verify-scene.mjs",
+    "start": "node -e \"import('node:http').then(async({default:h})=>{const f=await import('node:fs/promises'),p=await import('node:path'),r=process.cwd(),m={'.html':'text/html;charset=utf-8','.js':'text/javascript;charset=utf-8','.css':'text/css;charset=utf-8','.woff2':'font/woff2','.jpg':'image/jpeg','.svg':'image/svg+xml','.txt':'text/plain;charset=utf-8'};h.createServer(async(q,s)=>{const u=decodeURIComponent((q.url||'/').split('?')[0]);let t=p.join(r,u==='/'?'另一个世界/index.html':u);if(t.endsWith(p.sep))t=p.join(t,'index.html');try{const d=await f.readFile(t);s.writeHead(200,{'Content-Type':m[p.extname(t)]||'application/octet-stream'}).end(d)}catch{try{const d=await f.readFile(p.join(t,'index.html'));s.writeHead(200,{'Content-Type':'text/html;charset=utf-8'}).end(d)}catch{s.writeHead(404).end('Not found')}}}).listen(8096,'127.0.0.1',()=>console.log('http://127.0.0.1:8096/另一个世界/'))})\""
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.2",
+    "three": "0.170.0"
+  }
+}
